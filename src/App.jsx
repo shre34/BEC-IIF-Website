@@ -3,7 +3,7 @@ import { useEffect,useState } from 'react';
 import { Menu,X,ArrowUpRight,Factory,Users,Wrench,GraduationCap,Boxes,MapPin,Mail,ChevronDown,Phone } from 'lucide-react';
 
 const leaders=[
- {role:'HOD',name:'Dr. Vinay V Kuppast',image:'/assets/people/hod.webp'},
+ {role:'HOD',name:'Prof. H. R. Patil',image:'/assets/people/hod-new.webp'},
  {role:'Coordinator',name:'Prof. S J Sanjay',image:'/assets/people/coordinator.webp'},
  {role:'President',name:'Vishwanath Diggavi',image:'/assets/people/president.jpg'},
  {role:'Vice President',name:'Shreyas Suresh Rathod',image:'/assets/people/vice-president.jpg'}
