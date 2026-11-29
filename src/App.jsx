@@ -6,7 +6,7 @@ const leaders=[
  {role:'HOD',name:'Prof. H. R. Patil',image:'/assets/people/hod-new.webp'},
  {role:'Coordinator',name:'Prof. S J Sanjay',image:'/assets/people/coordinator.webp'},
  {role:'President',name:'Vishwanath Diggavi',image:'/assets/people/president-transparent.webp'},
- {role:'Vice President',name:'Shreyas Suresh Rathod',image:'/assets/people/vice-president-cutout-cropped.png'}
+ {role:'Vice President',name:'Shreyas Suresh Rathod',image:'/assets/people/vp-cutout.webp'}
 ];
 const executiveMembers=[
  {role:'President',name:'Vishwanath Diggavi'},
