@@ -225,3 +225,7 @@ footer{background:#202722;color:#f3f0e8;border-top:2px solid var(--ink)}.footer-
 .team-wall article:nth-child(3) .large-photo,.team-wall article:nth-child(4) .large-photo{background:#fff!important}
 .team-wall article:nth-child(3) .large-photo img,.team-wall article:nth-child(4) .large-photo img{transform:translateY(12px)!important}
 
+
+/* Contact details identify the chapter contact */
+.contact-info>a small{display:block;margin-top:5px;font:500 11px Manrope;color:#59615b}
+
