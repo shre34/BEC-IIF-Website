@@ -220,3 +220,8 @@ footer{background:#202722;color:#f3f0e8;border-top:2px solid var(--ink)}.footer-
 .mini-photo,.large-photo{background:#f3f0e8!important}
 .mini-photo img,.large-photo img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:cover!important;object-position:center top!important;display:block!important}
 .mini-person:nth-child(3) .mini-photo img,.mini-person:nth-child(4) .mini-photo img,.team-wall article:nth-child(3) .large-photo img,.team-wall article:nth-child(4) .large-photo img{object-position:center 0%!important}
+
+/* People page: match student portrait backgrounds and add headroom */
+.team-wall article:nth-child(3) .large-photo,.team-wall article:nth-child(4) .large-photo{background:#fff!important}
+.team-wall article:nth-child(3) .large-photo img,.team-wall article:nth-child(4) .large-photo img{transform:translateY(12px)!important}
+
